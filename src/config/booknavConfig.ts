@@ -186,6 +186,12 @@ export const booknavConfig: BooknavGroup[] = [
 				desc: "免费游戏下载",
 				weight: 5,
 			},
+			{
+				title: "阿里云控制台",
+				url: "https://home.console.aliyun.com/",
+				desc: "给服务器和网站用的控制台",
+				weight: 4,
+			},
 		],
 	},
 	{
