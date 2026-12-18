@@ -260,4 +260,25 @@ export const booknavConfig: BooknavGroup[] = [
 			},
 		],
 	},
+	{
+		id: "games",
+		name: "游戏",
+		icon: "material-symbols:sports-esports-outline-rounded",
+		desc: "闲下来动动脑子的",
+		weight: 40,
+		items: [
+			{
+				title: "Sudoku Coach",
+				url: "https://sudoku.coach/",
+				desc: "图丫丫推荐的益智游戏",
+				weight: 10,
+			},
+			{
+				title: "Online Go",
+				url: "https://online-go.com/",
+				desc: "褚嬴力推的游戏",
+				weight: 9,
+			},
+		],
+	},
 ];
